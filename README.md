@@ -61,7 +61,6 @@ spacePong/
 │   ├── images/        # Nebula background
 │   └── sprites/       # Paddle and asteroid pixel art
 ├── data/              # Local rally record (created locally)
-├── docs/              # Gameplay GIF
 ├── src/
 │   ├── core/          # Game loop, entities, physics
 │   ├── graphics/      # UI, effects, sprite generation
