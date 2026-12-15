@@ -1,7 +1,5 @@
 # Space Pong
 
-**ASHTORIUM / EXPERIMENT 001**
-
 A monochrome reimagining of the classic Pong arcade game, set against a distant nebula. Defend your space station, rally an asteroid, and challenge the Mainframe.
 
 Built with Python, pixel art, and a love of all things space.
@@ -95,5 +93,3 @@ The game's pixel-art sprites are defined in `src/graphics/sprites.py`.
 Third-party media remain subject to their respective licences.
 
 ---
-
-*Ashtorium — a little collection of creative coding experiments inspired by art, science, and the cosmos.*
