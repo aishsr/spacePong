@@ -83,12 +83,4 @@ The game's pixel-art sprites are defined in `src/graphics/sprites.py`.
 - Pillow — background processing and pixel-art sprite generation
 - Pygame — background music and retro sound effects
 
-## Asset credits
-
-- Background: `assets/images/nebula.png` — original source and licence to be confirmed.
-- Music: `assets/audio/retroBeat.mp3` — original source and licence to be confirmed.
-- Paddle and asteroid sprites: generated programmatically for Space Pong.
-
-Third-party media remain subject to their respective licences.
-
 ---
