@@ -1,0 +1,40 @@
+"""Central settings for Space Pong."""
+from pathlib import Path
+
+WIDTH = HEIGHT = 600
+PADDLE_WIDTH, PADDLE_HEIGHT = 20, 100
+BALL_RADIUS = 10
+BALL_SPEED_X, BALL_SPEED_Y = 180, 140
+SPEED_INCREASE = 1.03
+PC_SPEED, PC_DEAD_ZONE = 150, 15
+TOP_BOUNDARY, BOTTOM_BOUNDARY, SIDE_BOUNDARY = 235, -280, 290
+WIN_SCORE = 10
+MUSIC_VOLUME, SFX_VOLUME = 0.4, 0.35
+BACKGROUND_BRIGHTNESS = 0.45
+TRAIL_LENGTH = 20
+PARTICLES_PER_HIT = 16
+
+BASE_DIR = Path(__file__).resolve().parent
+
+# Directories
+ASSETS_DIR = BASE_DIR / 'assets'
+AUDIO_DIR = ASSETS_DIR / 'audio'
+IMAGES_DIR = ASSETS_DIR / 'images'
+
+# Assets
+MUSIC_FILE = AUDIO_DIR / 'retroBeat.mp3'
+
+# Images
+NEBULA_IMAGE = IMAGES_DIR / 'nebula.png'
+BACKGROUND_IMAGE = IMAGES_DIR / 'background.gif'
+
+# Saved game data
+DATA_DIR = BASE_DIR / 'data'
+RECORD_FILE = DATA_DIR / 'space_pong_record.txt'
+
+PADDLE_X = 250
+OUTLINE_WIDTH = 2
+FRAME_MS = 16
+MAX_DT = 0.033
+ENABLE_TRAIL = False
+TRAIL_STIPPLE = 'gray50'
