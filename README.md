@@ -1,27 +1,99 @@
-# Space Pong — Ashtorium
+# Space Pong
 
-A monochrome space arcade made with Python Turtle, Pillow and Pygame.
+**ASHTORIUM / EXPERIMENT 001**
 
-## Run locally
+A monochrome reimagining of the classic Pong arcade game, set against a distant nebula. Defend your space station, rally an asteroid, and challenge the Mainframe.
 
-1. Extract this folder. Copy your existing `retroBeat.mp3` and `nebula.png` (or `nebula.webp`, `nebula.jpg`, `nebula.jpeg`) into the same folder as `main.py`. Your existing `background.gif` and `space_pong_record.txt` can also be copied here. The game generates these files as needed. The original uploaded WebP filename is also recognized. No media is bundled in this code-only archive.
-2. In a terminal in this folder, run `python -m pip install -r requirements.txt`.
-3. Run `python main.py` (or select `main.py` in your IDE). Do not run helper modules individually.
+Built with Python, pixel art, and a love of all things space.
 
-Move your mouse vertically to control the right paddle. Press M to toggle music. First to 10 wins; click Play Again to restart. The game can run without music or a background if the media files are missing.
+<p align="center">
+  <img src="assets/images/preview.gif" alt="Space Pong gameplay" width="500">
+</p>
 
-## Modules
+## Features
 
-- `main.py`: entry point
-- `game.py`: state, input, scoring, and main loop
-- `config.py`: all key dimensions, speed, volume, and effect options
-- `entities.py`: outlined Turtle shapes
-- `physics.py`: collisions, ball movement, PC movement
-- `effects.py`: starburst and optional comet trail
-- `audio.py`: music and generated sound effects
-- `ui.py`: window, background, scoreboard, overlays
-- `storage.py`: persistent rally record
+- Grayscale space-station paddles and a pixel-art asteroid
+- Nebula background and retro arcade soundtrack
+- Single-player gameplay against a computer opponent
+- Increasing asteroid speed with every paddle hit
+- Starburst impact particles and an optional comet trail
+- Live scoring, rally tracking, and local longest-rally storage
+- Start screen, game-over screen, and replay
 
-Set `ENABLE_TRAIL = True` in `config.py` to restore the optional 50%-stippled trail. It is off by default. There is no center line. The ball radius is 10 px. Asset paths are relative to the project folder, independent of the IDE working directory.
+## Getting started
 
-The modules do not open a window or start music on import. `main.py` creates the `Game` and runs it. Keep the modules together in one directory.
+You'll need Python 3 with Tkinter (Turtle), Pillow, and Pygame. On Linux, Tkinter may need to be installed separately.
+
+```bash
+git clone https://github.com/aishsr/spacePong.git
+cd spacePong
+python -m pip install -r requirements.txt
+```
+
+Create the `data/` directory if it does not exist:
+
+```bash
+mkdir data
+```
+
+Launch the game from the project root:
+
+```bash
+python main.py
+```
+
+Use `python3` instead of `python` if required by your system.
+
+## How to play
+
+| Control | Action |
+| --- | --- |
+| Left click | Start the game / select Play Again |
+| Mouse movement | Move your paddle vertically |
+| M | Toggle background music |
+
+You control the right paddle. The Mainframe controls the left. Return the asteroid to keep your rally alive. The first player to score 10 points wins.
+
+## Project structure
+
+```text
+spacePong/
+├── assets/
+│   ├── audio/         # Background music
+│   ├── images/        # Nebula background
+│   └── sprites/       # Paddle and asteroid pixel art
+├── data/              # Local rally record (created locally)
+├── docs/              # Gameplay GIF
+├── src/
+│   ├── core/          # Game loop, entities, physics
+│   ├── graphics/      # UI, effects, sprite generation
+│   └── services/      # Audio and record storage
+├── config.py          # Shared game settings
+├── main.py            # Entry point
+└── requirements.txt
+```
+
+## Customization
+
+Edit `config.py` to experiment with ball speed, opponent difficulty, paddle dimensions, music volume, background brightness, and winning score. Set `ENABLE_TRAIL = True` to enable the optional comet trail.
+
+The game's pixel-art sprites are defined in `src/graphics/sprites.py`.
+
+## Built with
+
+- Python — game logic and application structure
+- Turtle / Tkinter — window, rendering, and controls
+- Pillow — background processing and pixel-art sprite generation
+- Pygame — background music and retro sound effects
+
+## Asset credits
+
+- Background: `assets/images/nebula.png` — original source and licence to be confirmed.
+- Music: `assets/audio/retroBeat.mp3` — original source and licence to be confirmed.
+- Paddle and asteroid sprites: generated programmatically for Space Pong.
+
+Third-party media remain subject to their respective licences.
+
+---
+
+*Ashtorium — a little collection of creative coding experiments inspired by art, science, and the cosmos.*
